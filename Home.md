@@ -5,6 +5,7 @@ Welcome to the wikidemo wiki!
 
 ### Sur ici le niveau 3 
 
+[une nouvelle page](schema)
 
 ```mermaid
 pie title NETFLIX
