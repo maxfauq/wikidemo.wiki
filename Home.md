@@ -14,6 +14,8 @@ pie title NETFLIX
 
 ## Un diagramme de classe 
 
+
+```mermaid
 ---
 title: Animal example
 ---
@@ -40,3 +42,4 @@ classDiagram
         +bool is_wild
         +run()
     }
+```
